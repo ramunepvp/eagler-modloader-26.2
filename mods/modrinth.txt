@@ -3,3 +3,12 @@ appleskin
 bactromod
 badoptimizations
 betterf3
+clumps
+combat-hitboxes
+complete-shield-fixes
+consumableoptimizer
+crosshair-addons-public
+cull-leaves
+dynamic-fps
+marlow-crystal-optimizer
+memoryleakfix
