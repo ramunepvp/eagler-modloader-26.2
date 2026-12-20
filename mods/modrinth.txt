@@ -8,10 +8,5 @@ complete-shield-fixes
 crosshair-addons-public
 cull-leaves
 marlow-crystal-optimizer
-morechathistory
-pearl_optimizer
-playerhealthindicatorplus
-shulkerboxtooltip
 statuseffecttimer
 totemcounter
-ukus-armor-hud
