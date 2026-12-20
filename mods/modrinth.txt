@@ -10,3 +10,9 @@ cull-leaves
 marlow-crystal-optimizer
 statuseffecttimer
 totemcounter
+marlow-crystal-optimizer
+morechathistory
+pearl_optimizer
+playerhealthindicatorplus
+shulkerboxtooltip
+ukus-armor-hud
